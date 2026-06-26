@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+httpx
+supabase
+pydantic-settings
+python-dotenv
+tenacity
+google-generativeai
+python-Levenshtein
+pytest
+pytest-asyncio
+respx

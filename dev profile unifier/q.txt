@@ -1,0 +1,1153 @@
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install fastapipip install uvicorn[standard]
+ERROR: Could not find a version that satisfies the requirement fastapipip (from versions: none)
+ERROR: No matching distribution found for fastapipip
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install httpx
+Collecting httpx
+  Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: anyio in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpx) (4.14.1)
+Collecting certifi (from httpx)
+  Downloading certifi-2026.6.17-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx)
+  Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Requirement already satisfied: idna in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpx) (3.18)
+Collecting h11>=0.16 (from httpcore==1.*->httpx)
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Requirement already satisfied: typing_extensions>=4.5 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from anyio->httpx) (4.15.0)
+Using cached httpx-0.28.1-py3-none-any.whl (73 kB)
+Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading certifi-2026.6.17-py3-none-any.whl (133 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 133.3/133.3 kB 561.9 kB/s eta 0:00:00
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Installing collected packages: h11, certifi, httpcore, httpx
+Successfully installed certifi-2026.6.17 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install supabase
+Collecting supabase
+  Downloading supabase-2.31.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting realtime==2.31.0 (from supabase)
+  Downloading realtime-2.31.0-py3-none-any.whl.metadata (7.0 kB)
+Collecting supabase-functions==2.31.0 (from supabase)
+  Downloading supabase_functions-2.31.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting storage3==2.31.0 (from supabase)
+  Downloading storage3-2.31.0-py3-none-any.whl.metadata (2.2 kB)
+Collecting supabase-auth==2.31.0 (from supabase)
+  Downloading supabase_auth-2.31.0-py3-none-any.whl.metadata (6.4 kB)
+Collecting postgrest==2.31.0 (from supabase)
+  Downloading postgrest-2.31.0-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: httpx<0.29,>=0.26 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from supabase) (0.28.1)
+Collecting yarl>=1.22.0 (from supabase)
+  Downloading yarl-1.24.2-cp312-cp312-win_amd64.whl.metadata (97 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 97.2/97.2 kB 58.0 kB/s eta 0:00:00
+Collecting deprecation>=2.1.0 (from postgrest==2.31.0->supabase)
+  Downloading deprecation-2.1.0-py2.py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: pydantic<3.0,>=1.9 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from postgrest==2.31.0->supabase) (2.13.4)
+Requirement already satisfied: typing-extensions>=4.14.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from realtime==2.31.0->supabase) (4.15.0)
+Collecting websockets<16,>=11 (from realtime==2.31.0->supabase)
+  Downloading websockets-15.0.1-cp312-cp312-win_amd64.whl.metadata (7.0 kB)
+Collecting pyjwt>=2.12.0 (from pyjwt[crypto]>=2.12.0->supabase-auth==2.31.0->supabase)
+  Downloading pyjwt-2.13.0-py3-none-any.whl.metadata (3.4 kB)
+Collecting strenum>=0.4.15 (from supabase-functions==2.31.0->supabase)
+  Downloading StrEnum-0.4.15-py3-none-any.whl.metadata (5.3 kB)
+Requirement already satisfied: anyio in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpx<0.29,>=0.26->supabase) (4.14.1)
+Requirement already satisfied: certifi in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpx<0.29,>=0.26->supabase) (2026.6.17)
+Requirement already satisfied: httpcore==1.* in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpx<0.29,>=0.26->supabase) (1.0.9)
+Requirement already satisfied: idna in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpx<0.29,>=0.26->supabase) (3.18)
+Requirement already satisfied: h11>=0.16 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from httpcore==1.*->httpx<0.29,>=0.26->supabase) (0.16.0)
+Collecting multidict>=4.0 (from yarl>=1.22.0->supabase)
+  Downloading multidict-6.7.1-cp312-cp312-win_amd64.whl.metadata (5.5 kB)
+Collecting propcache>=0.2.1 (from yarl>=1.22.0->supabase)
+  Downloading propcache-0.5.2-cp312-cp312-win_amd64.whl.metadata (17 kB)
+Collecting packaging (from deprecation>=2.1.0->postgrest==2.31.0->supabase)
+  Using cached packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting h2<5,>=3 (from httpx[http2]<0.29,>=0.26->postgrest==2.31.0->supabase)
+  Downloading h2-4.3.0-py3-none-any.whl.metadata (5.1 kB)
+Requirement already satisfied: annotated-types>=0.6.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic<3.0,>=1.9->postgrest==2.31.0->supabase) (0.7.0)
+Requirement already satisfied: pydantic-core==2.46.4 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic<3.0,>=1.9->postgrest==2.31.0->supabase) (2.46.4)
+Requirement already satisfied: typing-inspection>=0.4.2 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic<3.0,>=1.9->postgrest==2.31.0->supabase) (0.4.2)
+Collecting cryptography>=3.4.0 (from pyjwt[crypto]>=2.12.0->supabase-auth==2.31.0->supabase)
+  Using cached cryptography-49.0.0-cp311-abi3-win_amd64.whl.metadata (4.3 kB)
+Collecting cffi>=2.0.0 (from cryptography>=3.4.0->pyjwt[crypto]>=2.12.0->supabase-auth==2.31.0->supabase)
+  Using cached cffi-2.0.0-cp312-cp312-win_amd64.whl.metadata (2.6 kB)
+Collecting hyperframe<7,>=6.1 (from h2<5,>=3->httpx[http2]<0.29,>=0.26->postgrest==2.31.0->supabase)
+  Downloading hyperframe-6.1.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting hpack<5,>=4.1 (from h2<5,>=3->httpx[http2]<0.29,>=0.26->postgrest==2.31.0->supabase)
+  Downloading hpack-4.2.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=3.4.0->pyjwt[crypto]>=2.12.0->supabase-auth==2.31.0->supabase)
+  Using cached pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+Downloading supabase-2.31.0-py3-none-any.whl (16 kB)
+Downloading postgrest-2.31.0-py3-none-any.whl (23 kB)
+Downloading realtime-2.31.0-py3-none-any.whl (22 kB)
+Downloading storage3-2.31.0-py3-none-any.whl (28 kB)
+Downloading supabase_auth-2.31.0-py3-none-any.whl (48 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 48.4/48.4 kB 106.2 kB/s eta 0:00:00
+Downloading supabase_functions-2.31.0-py3-none-any.whl (8.8 kB)
+Downloading yarl-1.24.2-cp312-cp312-win_amd64.whl (92 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.9/92.9 kB 94.5 kB/s eta 0:00:00
+Downloading deprecation-2.1.0-py2.py3-none-any.whl (11 kB)
+Downloading multidict-6.7.1-cp312-cp312-win_amd64.whl (46 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.1/46.1 kB 56.0 kB/s eta 0:00:00
+Downloading propcache-0.5.2-cp312-cp312-win_amd64.whl (42 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.3/42.3 kB 64.2 kB/s eta 0:00:00
+Downloading pyjwt-2.13.0-py3-none-any.whl (31 kB)
+Downloading StrEnum-0.4.15-py3-none-any.whl (8.9 kB)
+Downloading websockets-15.0.1-cp312-cp312-win_amd64.whl (176 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 176.8/176.8 kB 83.3 kB/s eta 0:00:00
+Using cached cryptography-49.0.0-cp311-abi3-win_amd64.whl (3.8 MB)
+Downloading h2-4.3.0-py3-none-any.whl (61 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.8/61.8 kB 62.2 kB/s eta 0:00:00
+Using cached packaging-26.2-py3-none-any.whl (100 kB)
+Using cached cffi-2.0.0-cp312-cp312-win_amd64.whl (183 kB)
+Downloading hpack-4.2.0-py3-none-any.whl (34 kB)
+Downloading hyperframe-6.1.0-py3-none-any.whl (13 kB)
+Using cached pycparser-3.0-py3-none-any.whl (48 kB)
+Installing collected packages: strenum, websockets, pyjwt, pycparser, propcache, packaging, multidict, hyperframe, hpack, yarl, h2, deprecation, cffi, realtime, cryptography, supabase-functions, storage3, postgrest, supabase-auth, supabase
+Successfully installed cffi-2.0.0 cryptography-49.0.0 deprecation-2.1.0 h2-4.3.0 hpack-4.2.0 hyperframe-6.1.0 multidict-6.7.1 packaging-26.2 postgrest-2.31.0 propcache-0.5.2 pycparser-3.0 pyjwt-2.13.0 realtime-2.31.0 storage3-2.31.0 strenum-0.4.15 supabase-2.31.0 supabase-auth-2.31.0 supabase-functions-2.31.0 websockets-15.0.1 yarl-1.24.2
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install pydantic-settings
+Collecting pydantic-settings
+  Downloading pydantic_settings-2.14.2-py3-none-any.whl.metadata (3.4 kB)
+Requirement already satisfied: pydantic>=2.7.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic-settings) (2.13.4)
+INFO: pip is looking at multiple versions of pydantic-settings to determine which version is compatible with other requirements. This could take a while.
+  Using cached pydantic_settings-2.14.1-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.14.0-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.13.1-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.13.0-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.12.0-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.11.0-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.10.1-py3-none-any.whl.metadata (3.4 kB)
+INFO: pip is still looking at multiple versions of pydantic-settings to determine which version is compatible with other requirements. This could take a while.
+  Downloading pydantic_settings-2.10.0-py3-none-any.whl.metadata (3.4 kB)
+  Downloading pydantic_settings-2.9.1-py3-none-any.whl.metadata (3.8 kB)
+  Downloading pydantic_settings-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+  Downloading pydantic_settings-2.8.1-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.8.0-py3-none-any.whl.metadata (3.5 kB)
+INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+  Downloading pydantic_settings-2.7.1-py3-none-any.whl.metadata (3.5 kB)
+  Using cached pydantic_settings-2.7.0-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.6.1-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.6.0-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.5.2-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.5.1-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.5.0-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.4.0-py3-none-any.whl.metadata (3.5 kB)
+  Downloading pydantic_settings-2.3.4-py3-none-any.whl.metadata (3.3 kB)
+  Downloading pydantic_settings-2.3.3-py3-none-any.whl.metadata (3.3 kB)
+  Downloading pydantic_settings-2.3.2-py3-none-any.whl.metadata (3.3 kB)
+  Downloading pydantic_settings-2.3.1-py3-none-any.whl.metadata (3.3 kB)
+  Downloading pydantic_settings-2.3.0-py3-none-any.whl.metadata (3.3 kB)
+  Downloading pydantic_settings-2.2.1-py3-none-any.whl.metadata (3.1 kB)
+  Downloading pydantic_settings-2.2.0-py3-none-any.whl.metadata (3.1 kB)
+  Downloading pydantic_settings-2.1.0-py3-none-any.whl.metadata (2.9 kB)
+  Downloading pydantic_settings-2.0.3-py3-none-any.whl.metadata (2.9 kB)
+  Downloading pydantic_settings-2.0.2-py3-none-any.whl.metadata (2.9 kB)
+  Downloading pydantic_settings-2.0.1-py3-none-any.whl.metadata (2.8 kB)
+  Downloading pydantic_settings-2.0.0-py3-none-any.whl.metadata (2.9 kB)
+  Downloading pydantic_settings-1.99-py3-none-any.whl.metadata (3.8 kB)
+Collecting pydantic==v2.0a3 (from pydantic-settings)
+  Downloading pydantic-2.0a3-py3-none-any.whl.metadata (114 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 114.7/114.7 kB 51.0 kB/s eta 0:00:00
+Collecting pydantic-settings
+  Downloading pydantic_settings-0.2.5-py3-none-any.whl.metadata (5.8 kB)
+Collecting attrs<20.0,>=19.1 (from pydantic-settings)
+  Downloading attrs-19.3.0-py2.py3-none-any.whl.metadata (9.0 kB)
+Collecting class-doc==0.2.0b (from pydantic-settings)
+  Downloading class_doc-0.2.0b0-py3-none-any.whl.metadata (2.8 kB)
+Collecting pyyaml<6.0.0,>=5.1.2 (from pydantic-settings)
+  Downloading PyYAML-5.4.1.tar.gz (175 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 175.1/175.1 kB 57.7 kB/s eta 0:00:00
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... error
+  error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [67 lines of output]
+      C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\wheel\bdist_wheel.py:4: FutureWarning: The 'wheel' package is no longer the canonical location of the 'bdist_wheel' command, and will be removed in a future release. Please update to setuptools v70.1 or later which contains an integrated version of this command.
+        warn(
+      C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+      
+              ********************************************************************************
+              Please consider removing the following classifiers in favor of a SPDX license expression:
+      
+              License :: OSI Approved :: MIT License
+      
+              See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+              ********************************************************************************
+      
+      !!
+        self._finalize_license_expression()
+      running egg_info
+      writing lib3\PyYAML.egg-info\PKG-INFO
+      writing dependency_links to lib3\PyYAML.egg-info\dependency_links.txt
+      writing top-level names to lib3\PyYAML.egg-info\top_level.txt
+      Traceback (most recent call last):
+        File "C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 353, in <module>
+          main()
+        File "C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 335, in main
+          json_out['return_val'] = hook(**hook_input['kwargs'])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 118, in get_requires_for_build_wheel
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+          exec(code, locals())
+        File "<string>", line 271, in <module>
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\__init__.py", line 117, in setup
+          return distutils.core.setup(**attrs)  # type: ignore[return-value]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+          return run_commands(dist)
+                 ^^^^^^^^^^^^^^^^^^
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+          dist.run_commands()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1000, in run_commands
+          self.run_command(cmd)
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\dist.py", line 1107, in run_command
+          super().run_command(command)
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1019, in run_command
+          cmd_obj.run()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+          self.find_sources()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+          mm.run()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 542, in run
+          self.add_defaults()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 580, in add_defaults
+          sdist.add_defaults(self)
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\sdist.py", line 110, in add_defaults
+          super().add_defaults()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+          self._add_defaults_ext()
+        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+          self.filelist.extend(build_ext.get_source_files())
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "<string>", line 201, in get_source_files
+      AttributeError: 'build_ext' object has no attribute 'cython_sources'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install tenacity
+Collecting tenacity
+  Using cached tenacity-9.1.4-py3-none-any.whl.metadata (1.2 kB)
+Using cached tenacity-9.1.4-py3-none-any.whl (28 kB)
+Installing collected packages: tenacity
+Successfully installed tenacity-9.1.4
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install google-generativeai
+Collecting google-generativeai
+  Downloading google_generativeai-0.8.6-py3-none-any.whl.metadata (3.9 kB)
+Collecting google-ai-generativelanguage==0.6.15 (from google-generativeai)
+  Downloading google_ai_generativelanguage-0.6.15-py3-none-any.whl.metadata (5.7 kB)
+Collecting google-api-core (from google-generativeai)
+  Using cached google_api_core-2.31.0-py3-none-any.whl.metadata (3.2 kB)
+Collecting google-api-python-client (from google-generativeai)
+  Downloading google_api_python_client-2.198.0-py3-none-any.whl.metadata (7.0 kB)
+Collecting google-auth>=2.15.0 (from google-generativeai)
+  Downloading google_auth-2.55.1-py3-none-any.whl.metadata (5.1 kB)
+Collecting protobuf (from google-generativeai)
+  Using cached protobuf-7.35.1-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Requirement already satisfied: pydantic in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from google-generativeai) (2.13.4)
+Collecting tqdm (from google-generativeai)
+  Downloading tqdm-4.68.3-py3-none-any.whl.metadata (57 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.4/57.4 kB 150.5 kB/s eta 0:00:00
+Requirement already satisfied: typing-extensions in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from google-generativeai) (4.15.0)
+Collecting proto-plus<2.0.0dev,>=1.22.3 (from google-ai-generativelanguage==0.6.15->google-generativeai)
+  Using cached proto_plus-1.28.0-py3-none-any.whl.metadata (2.2 kB)
+Collecting protobuf (from google-generativeai)
+  Using cached protobuf-5.29.6-cp310-abi3-win_amd64.whl.metadata (592 bytes)
+Collecting googleapis-common-protos<2.0.0,>=1.63.2 (from google-api-core->google-generativeai)
+  Using cached googleapis_common_protos-1.75.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting requests<3.0.0,>=2.33.0 (from google-api-core->google-generativeai)
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting pyasn1-modules>=0.2.1 (from google-auth>=2.15.0->google-generativeai)
+  Using cached pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: cryptography>=38.0.3 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from google-auth>=2.15.0->google-generativeai) (49.0.0)
+Collecting httplib2<1.0.0,>=0.19.0 (from google-api-python-client->google-generativeai)
+  Using cached httplib2-0.31.2-py3-none-any.whl.metadata (2.2 kB)
+Collecting google-auth-httplib2<1.0.0,>=0.2.0 (from google-api-python-client->google-generativeai)
+  Using cached google_auth_httplib2-0.4.0-py3-none-any.whl.metadata (3.0 kB)
+Collecting uritemplate<5,>=3.0.1 (from google-api-python-client->google-generativeai)
+  Using cached uritemplate-4.2.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: annotated-types>=0.6.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic->google-generativeai) (0.7.0)
+Requirement already satisfied: pydantic-core==2.46.4 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic->google-generativeai) (2.46.4)
+Requirement already satisfied: typing-inspection>=0.4.2 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic->google-generativeai) (0.4.2)
+Collecting colorama (from tqdm->google-generativeai)
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Requirement already satisfied: cffi>=2.0.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from cryptography>=38.0.3->google-auth>=2.15.0->google-generativeai) (2.0.0)
+Collecting grpcio<2.0.0,>=1.41.0 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai)
+  Using cached grpcio-1.81.1-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+Collecting grpcio-status<2.0.0,>=1.41.0 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai)
+  Using cached grpcio_status-1.81.1-py3-none-any.whl.metadata (1.2 kB)
+Collecting pyparsing<4,>=3.1 (from httplib2<1.0.0,>=0.19.0->google-api-python-client->google-generativeai)
+  Using cached pyparsing-3.3.2-py3-none-any.whl.metadata (5.8 kB)
+Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=2.15.0->google-generativeai)
+  Using cached pyasn1-0.6.3-py3-none-any.whl.metadata (8.4 kB)
+Collecting charset_normalizer<4,>=2 (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai)
+  Using cached charset_normalizer-3.4.7-cp312-cp312-win_amd64.whl.metadata (41 kB)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai) (3.18)
+Collecting urllib3<3,>=1.26 (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai)
+  Using cached urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Requirement already satisfied: certifi>=2023.5.7 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai) (2026.6.17)
+Requirement already satisfied: pycparser in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from cffi>=2.0.0->cryptography>=38.0.3->google-auth>=2.15.0->google-generativeai) (3.0)
+INFO: pip is looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+Collecting grpcio-status<2.0.0,>=1.41.0 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai)
+  Using cached grpcio_status-1.81.0-py3-none-any.whl.metadata (1.2 kB)
+  Using cached grpcio_status-1.80.0-py3-none-any.whl.metadata (1.3 kB)
+  Using cached grpcio_status-1.78.0-py3-none-any.whl.metadata (1.3 kB)
+  Using cached grpcio_status-1.76.0-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.75.1-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.75.0-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.74.0-py3-none-any.whl.metadata (1.1 kB)
+INFO: pip is still looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+  Using cached grpcio_status-1.73.1-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.73.0-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.72.2-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.72.1-py3-none-any.whl.metadata (1.1 kB)
+  Using cached grpcio_status-1.71.2-py3-none-any.whl.metadata (1.1 kB)
+Downloading google_generativeai-0.8.6-py3-none-any.whl (155 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 155.1/155.1 kB 85.8 kB/s eta 0:00:00
+Downloading google_ai_generativelanguage-0.6.15-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 137.1 kB/s eta 0:00:00
+Using cached google_api_core-2.31.0-py3-none-any.whl (173 kB)
+Downloading google_auth-2.55.1-py3-none-any.whl (252 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 252.3/252.3 kB 212.4 kB/s eta 0:00:00
+Using cached protobuf-5.29.6-cp310-abi3-win_amd64.whl (435 kB)
+Downloading google_api_python_client-2.198.0-py3-none-any.whl (15.6 MB)
+   ━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/15.6 MB 48.7 kB/s eta 0:03:44
+   'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>INFO: pip is still looking at multiple versions of pydantic-settings to determine which version is compatible with other requirements. This could take a while. 
+'INFO:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.10.0-py3-none-any.whl.metadata (3.4 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.9.1-py3-none-any.whl.metadata (3.8 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.9.0-py3-none-any.whl.metadata (3.8 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.8.1-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.8.0-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+'INFO:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.7.1-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached pydantic_settings-2.7.0-py3-none-any.whl.metadata (3.5 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.6.1-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.6.0-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.5.2-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.5.1-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.5.0-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.4.0-py3-none-any.whl.metadata (3.5 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.3.4-py3-none-any.whl.metadata (3.3 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.3.3-py3-none-any.whl.metadata (3.3 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.3.2-py3-none-any.whl.metadata (3.3 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.3.1-py3-none-any.whl.metadata (3.3 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.3.0-py3-none-any.whl.metadata (3.3 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.2.1-py3-none-any.whl.metadata (3.1 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.2.0-py3-none-any.whl.metadata (3.1 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.1.0-py3-none-any.whl.metadata (2.9 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.0.3-py3-none-any.whl.metadata (2.9 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.0.2-py3-none-any.whl.metadata (2.9 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.0.1-py3-none-any.whl.metadata (2.8 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-2.0.0-py3-none-any.whl.metadata (2.9 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-1.99-py3-none-any.whl.metadata (3.8 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting pydantic==v2.0a3 (from pydantic-settings)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic-2.0a3-py3-none-any.whl.metadata (114 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 114.7/114.7 kB 51.0 kB/s eta 0:00:00
+'━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting pydantic-settings
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading pydantic_settings-0.2.5-py3-none-any.whl.metadata (5.8 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting attrs<20.0,>=19.1 (from pydantic-settings)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading attrs-19.3.0-py2.py3-none-any.whl.metadata (9.0 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting class-doc==0.2.0b (from pydantic-settings)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading class_doc-0.2.0b0-py3-none-any.whl.metadata (2.8 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting pyyaml<6.0.0,>=5.1.2 (from pydantic-settings)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading PyYAML-5.4.1.tar.gz (175 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 175.1/175.1 kB 57.7 kB/s eta 0:00:00
+'━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Installing build dependencies ... done 
+'Installing' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Getting requirements to build wheel ... error
+'Getting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  error: subprocess-exited-with-error
+'error:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  × Getting requirements to build wheel did not run successfully.
+'×' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  │ exit code: 1
+'│' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  ╰─> [67 lines of output]
+'╰─' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\wheel\bdist_wheel.py:4: FutureWarning: The 'wheel' package is no longer the canonical location of the 'bdist_wheel' command, and will be removed in a future release. Please update to setuptools v70.1 or later which contains an integrated version of this command.
+The system cannot find the path specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        warn(
+'warn' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+The system cannot find the path specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      !!
+'!!' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>              ********************************************************************************
+'********************************************************************************' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>              Please consider removing the following classifiers in favor of a SPDX license expression:
+'Please' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>              License :: OSI Approved :: MIT License
+'License' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>              See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+'See' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>              ********************************************************************************
+'********************************************************************************' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      !!
+'!!' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        self._finalize_license_expression()
+'self._finalize_license_expression' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      running egg_info
+'running' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      writing lib3\PyYAML.egg-info\PKG-INFO
+'writing' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      writing dependency_links to lib3\PyYAML.egg-info\dependency_links.txt
+'writing' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      writing top-level names to lib3\PyYAML.egg-info\top_level.txt
+'writing' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      Traceback (most recent call last): 
+'Traceback' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 353, in <module>
+The syntax of the command is incorrect.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          main()
+'main' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 335, in main
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          json_out['return_val'] = hook(**hook_input['kwargs'])
+'json_out['return_val']' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+'^^^^^^^^^^^^^^' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 118, in get_requires_for_build_wheel
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          return hook(config_settings)
+'return' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>                 ^^^^^^^^^^^^^^^^^^^^^
+More?         File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+'^^^^^^^^^^' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          return self._get_build_requires(config_settings, requirements=[])
+'return' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+'^^^^^^^^^^^^^^^^^^^^^^^^^^^^^' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          self.run_setup()
+'self.run_setup' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          exec(code, locals())
+'exec' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "<string>", line 271, in <module>
+The syntax of the command is incorrect.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\__init__.py", line 117, in setup
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          return distutils.core.setup(**attrs)  # type: ignore[return-value]
+'return' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+More?         File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+'^^^^^^^^^^^^^^' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          return run_commands(dist)
+'return' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>                 ^^^^^^^^^^^^^^^^^^
+'^^^^^^^^^' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          dist.run_commands()
+'dist.run_commands' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1000, in run_commands
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          self.run_command(cmd)
+'self.run_command' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\dist.py", line 1107, in run_command
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          super().run_command(command)
+'super' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1019, in run_command
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          cmd_obj.run()
+'cmd_obj.run' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          self.find_sources()
+'self.find_sources' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          mm.run()
+'mm.run' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 542, in run
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          self.add_defaults()
+'self.add_defaults' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 580, in add_defaults
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          sdist.add_defaults(self)
+'sdist.add_defaults' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\command\sdist.py", line 110, in add_defaults
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          super().add_defaults()
+'super' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          self._add_defaults_ext()
+'self._add_defaults_ext' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "C:\Users\akhil\AppData\Local\Temp\pip-build-env-gehhs_cl\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>          self.filelist.extend(build_ext.get_source_files())
+'self.filelist.extend' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+'^^^^^^^^^^^^^^' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>        File "<string>", line 201, in get_source_files
+'File' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      AttributeError: 'build_ext' object has no attribute 'cython_sources'
+'AttributeError:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>      [end of output]
+'[end' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  note: This error originates from a subprocess, and is likely not a problem with pip.
+'note:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>error: subprocess-exited-with-error
+'error:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>× Getting requirements to build wheel did not run successfully.
+'×' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>│ exit code: 1
+'│' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>╰─> See above for output.
+'╰─' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>note: This error originates from a subprocess, and is likely not a problem with pip.
+'note:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>[notice] A new release of pip is available: 24.0 -> 26.1.2
+'[notice]' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>[notice] To update, run: python.exe -m pip install --upgrade pip
+'[notice]' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install tenacity
+C:\Users\akhil\OneDrive\Desktop\Dev was unexpected at this time.
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting tenacity
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached tenacity-9.1.4-py3-none-any.whl.metadata (1.2 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Using cached tenacity-9.1.4-py3-none-any.whl (28 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Installing collected packages: tenacity
+'Installing' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Successfully installed tenacity-9.1.4
+'Successfully' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>[notice] A new release of pip is available: 24.0 -> 26.1.2
+'[notice]' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>[notice] To update, run: python.exe -m pip install --upgrade pip
+'[notice]' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>pip install google-generativeai
+C:\Users\akhil\OneDrive\Desktop\Dev was unexpected at this time.
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting google-generativeai
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading google_generativeai-0.8.6-py3-none-any.whl.metadata (3.9 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting google-ai-generativelanguage==0.6.15 (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading google_ai_generativelanguage-0.6.15-py3-none-any.whl.metadata (5.7 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting google-api-core (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached google_api_core-2.31.0-py3-none-any.whl.metadata (3.2 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting google-api-python-client (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading google_api_python_client-2.198.0-py3-none-any.whl.metadata (7.0 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting google-auth>=2.15.0 (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading google_auth-2.55.1-py3-none-any.whl.metadata (5.1 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting protobuf (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached protobuf-7.35.1-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: pydantic in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from google-generativeai) (2.13.4)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting tqdm (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Downloading tqdm-4.68.3-py3-none-any.whl.metadata (57 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.4/57.4 kB 150.5 kB/s eta 0:00:00
+'━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: typing-extensions in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from google-generativeai) (4.15.0)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting proto-plus<2.0.0dev,>=1.22.3 (from google-ai-generativelanguage==0.6.15->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached proto_plus-1.28.0-py3-none-any.whl.metadata (2.2 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting protobuf (from google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached protobuf-5.29.6-cp310-abi3-win_amd64.whl.metadata (592 bytes)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting googleapis-common-protos<2.0.0,>=1.63.2 (from google-api-core->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached googleapis_common_protos-1.75.0-py3-none-any.whl.metadata (8.6 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting requests<3.0.0,>=2.33.0 (from google-api-core->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting pyasn1-modules>=0.2.1 (from google-auth>=2.15.0->google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: cryptography>=38.0.3 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from google-auth>=2.15.0->google-generativeai) (49.0.0)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting httplib2<1.0.0,>=0.19.0 (from google-api-python-client->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached httplib2-0.31.2-py3-none-any.whl.metadata (2.2 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting google-auth-httplib2<1.0.0,>=0.2.0 (from google-api-python-client->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached google_auth_httplib2-0.4.0-py3-none-any.whl.metadata (3.0 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting uritemplate<5,>=3.0.1 (from google-api-python-client->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached uritemplate-4.2.0-py3-none-any.whl.metadata (2.6 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: annotated-types>=0.6.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic->google-generativeai) (0.7.0)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: pydantic-core==2.46.4 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic->google-generativeai) (2.46.4)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: typing-inspection>=0.4.2 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from pydantic->google-generativeai) (0.4.2)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting colorama (from tqdm->google-generativeai)
+'Collecting' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: cffi>=2.0.0 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from cryptography>=38.0.3->google-auth>=2.15.0->google-generativeai) (2.0.0)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting grpcio<2.0.0,>=1.41.0 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio-1.81.1-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting grpcio-status<2.0.0,>=1.41.0 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.81.1-py3-none-any.whl.metadata (1.2 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting pyparsing<4,>=3.1 (from httplib2<1.0.0,>=0.19.0->google-api-python-client->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached pyparsing-3.3.2-py3-none-any.whl.metadata (5.8 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=2.15.0->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached pyasn1-0.6.3-py3-none-any.whl.metadata (8.4 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting charset_normalizer<4,>=2 (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached charset_normalizer-3.4.7-cp312-cp312-win_amd64.whl.metadata (41 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: idna<4,>=2.5 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai) (3.18)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting urllib3<3,>=1.26 (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: certifi>=2023.5.7 in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from requests<3.0.0,>=2.33.0->google-api-core->google-generativeai) (2026.6.17)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Requirement already satisfied: pycparser in c:\users\akhil\onedrive\desktop\dev profile unifier\dev profile unifier\venv\lib\site-packages (from cffi>=2.0.0->cryptography>=38.0.3->google-auth>=2.15.0->google-generativeai) (3.0)
+'Requirement' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>INFO: pip is looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+'INFO:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Collecting grpcio-status<2.0.0,>=1.41.0 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.10.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,!=2.8.*,!=2.9.*,<3.0.0dev,>=1.34.1->google-ai-generativelanguage==0.6.15->google-generativeai)
+The system cannot find the file specified.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.81.0-py3-none-any.whl.metadata (1.2 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.80.0-py3-none-any.whl.metadata (1.3 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.78.0-py3-none-any.whl.metadata (1.3 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.76.0-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.75.1-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.75.0-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.74.0-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>INFO: pip is still looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+'INFO:' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.73.1-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.73.0-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.72.2-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.72.1-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>  Using cached grpcio_status-1.71.2-py3-none-any.whl.metadata (1.1 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Downloading google_generativeai-0.8.6-py3-none-any.whl (155 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 155.1/155.1 kB 85.8 kB/s eta 0:00:00
+'━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Downloading google_ai_generativelanguage-0.6.15-py3-none-any.whl (1.3 MB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 137.1 kB/s eta 0:00:00
+'━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Using cached google_api_core-2.31.0-py3-none-any.whl (173 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Downloading google_auth-2.55.1-py3-none-any.whl (252 kB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 252.3/252.3 kB 212.4 kB/s eta 0:00:00
+'━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Using cached protobuf-5.29.6-cp310-abi3-win_amd64.whl (435 kB)
+'Using' is not recognized as an internal or external command,
+operable program or batch file.
+
+(venv) C:\Users\akhil\OneDrive\Desktop\Dev Profile Unifier\dev profile unifier>Downloading google_api_python_client-2.198.0-py3-none-any.whl (15.6 MB)
+'Downloading' is not recognized as an internal or external command,
+operable program or batch file.
